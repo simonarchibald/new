@@ -1,4 +1,4 @@
-**Week 10 — Archaeogaming and other playful approaches
+** Week 10 — Archaeogaming and other playful approaches
 
 The exhibit says "four or five women" made the Billings cheese in 1851, but it only names the family members who ran the dairy and sold at market, so the main character of my game had to be invented. The record keeps the names of the owners, not of the workers. The gravestones in Week 2 were similar, since a stone only records someone whose family could pay for one.
 
