@@ -11,4 +11,4 @@ The player chooses between milking or eating first, cheese or butter, and helpin
 I initially made the Borgrove project in Inform 7 instead of Ink, so it tried to compile an empty Inform file and failed with "There doesn't seem to be any location in this story." I made a new project using Ink. The first Ink build was empty too, because I had uploaded the script as a separate file and the compiler only reads main.ink. I pasted the script into main.ink, and the game then compiled and played.
 
 Figure 1. The game running in Borogove.
-![Billings dairy game](billings-ink-exercise/billingsdairy-ink.png)
+![Billings dairy game](billings-estate-ink-exercise/billingsdairy-ink.png)
