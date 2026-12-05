@@ -6,7 +6,7 @@ Personal Digital Archaeology Project, HIST3000a, Simon Archibald
 
 How has the material infrastructure through which I listen to music changed since 2018, and how has that shaped my listening?
 
-I originally wanted to look at how my music taste has changed since 2018, from mostly EDM, rap, and pop to almost entirely classical music. After feedback from Dr. Graham, I decided to focus more on the physical side of listening.
+I originally wanted to look at how my music taste has changed since 2018, from predominantly EDM, rap, and pop to almost entirely classical music. After feedback from Dr. Graham, I decided to focus more on the physical side of listening.
 
 ## Sources
 
