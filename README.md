@@ -61,7 +61,7 @@ I now rarely use the Spotify app, and have begun mostly using the web player or 
 
 ## What this shows
 
-The data let me follow the phones and computers much better than the things closest to my ears. What can be known about my listening depends on what each company chose to record, and some of it was recorded for Spotify's own systems, such as advertising inferences and playback predictions. Hacıgüzeller asks whether more maps mean more knowledge (2024, p. 81). Some 356,000 rows told me a great deal about devices and very little about attention, since a track that plays to the end doesn't show that I was listening to it.
+The data record the phones and computers I used much better than the headphones, earbuds and speakers. What can be known about my listening depends on what each company chose to record, and some of it was recorded for Spotify's own systems, such as advertising inferences and playback predictions. Hacıgüzeller asks whether more maps mean more knowledge (2024, p. 81). Some 356,000 rows told me a great deal about devices and very little about attention, since a track that plays to the end doesn't show that I was listening to it.
 
 ## More
 
