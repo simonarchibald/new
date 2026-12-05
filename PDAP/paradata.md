@@ -61,3 +61,30 @@ Some of the data was made for Spotify's own systems (advertising inferences, gen
 I also downloaded my YouTube watch history from Google Takeout. It only covers May 31 to November 20, 2026, and it records the title, channel and time of each video but no device or length of viewing. It also contains everything I watched, not only music, so I decided which videos counted as music by their channel and title. That decision is mine and approximate, and the counts depend on it. As with the Spotify exports, I am only putting monthly counts on GitHub, not the file itself.
 
 I checked the model identifiers against Apple's and EveryMac's lists.
+
+
+December 4
+
+**How the data were collected**
+
+I used the three data exports Spotify offers (the extended listening history, the account data and the technical log) and my YouTube history from Google Takeout. Having no means of controlling what they record, I could only choose which files to use and how to sort what was in them.
+
+**How the phone and computer chart was made**
+
+The chart comes from a short Python script, phone_vs_computer.py, that reads the JSON files of the extended listening history. The video files were left out (431 events, mostly podcasts), and so were podcast episodes and rows without a track name in the audio files. Rows that appeared in two files where the exports overlapped were counted once. Each event was sorted by its "platform" field: Huawei, iPhone, "ios" and Android count as phone, and everything else (Windows, OS X, "osx" and the web player) counts as computer. Hours were added up for each year from the "ms_played" field, and the chart was drawn with the Matplotlib library. It starts in 2017 because 2016 has only about 6 hours. The yearly hours are in phone-computer-hours.csv.
+
+**Choices and their implications**
+
+Counting hours rather than plays gives long pieces more weight than skipped songs. Since my move to classical music brought longer tracks, this choice strengthens the shift to the computer in later years.
+
+Sorting into only two groups, phone and computer, makes the change easy to see but hides the differences between one phone or computer and another.
+
+The three Spotify exports are kept separate because they cover different periods. The headphone counts from 2026 shouldn't be read back into earlier years.
+
+The YouTube counts depend on my rule for what counts as music, so they are approximate.
+
+Only counts are in this public repository, because the raw files contain personal information. As a result, nobody else can rerun the work from the original data.
+
+**Website**
+
+The one-page website is the README.md at the front of this repository.
