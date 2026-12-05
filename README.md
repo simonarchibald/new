@@ -61,8 +61,7 @@ I now rarely use the Spotify app, and have begun mostly using the web player or 
 
 ## What this shows
 
-The data record the phones and computers I used much better than the headphones, earbuds and speakers. What can be known about my listening depends on what each company chose to record, and some of it was recorded for Spotify's own systems, such as advertising inferences and playback predictions. Hacıgüzeller asks whether more maps mean more knowledge (2024, p. 81). Some 356,000 rows told me a great deal about devices and very little about attention, since a track that plays to the end doesn't show that I was listening to it.
-
+The data record the phones and computers I used much better than the headphones, earbuds and speakers, because what can be known about my listening depends on what each company chose to record. In the Week 8 lecture Dr. Graham suggested that generative AI could be studied archaeologically, as "layers of dead data, pattern detection throughout." My export has the same structure. Underneath are ten years of my plays, and running over them are Spotify's own models, which generate daylists, predict playback and infer advertising categories. The records I am studying were therefore made partly for those systems, and they keep what an app can observe: which device played a track, for how long, and whether it was skipped. More than 350,000 rows showed me the devices I used and how many times I played each song, but very little about my experience. Archaeology has always known people through the objects that happened to survive them, however partial or false, and often without knowing the reason they were made.
 ## More
 
 - [paradata.md](PDAP/paradata.md): how the data were collected and processed, with choices and problems
