@@ -118,3 +118,7 @@ October: YouTube 305, Spotify 672
 November (YouTube to the 20th, Spotify to the 18th): YouTube 252, Spotify 144
 
 In November YouTube passes Spotify, which fits my move away from the Spotify app. The two are not the same unit, though: a Spotify play counts even if I skipped it after a few seconds, and a YouTube entry counts a video once however long I watched it.
+
+December 4
+
+I put the findings together on one page, the README.md at the front of the repository, and added the headphone and monthly counts to the data folder. The method and its limitations are in paradata.md.
