@@ -73,7 +73,7 @@ I used the three data exports Spotify offers (the extended listening history, th
 
 The chart comes from a short Python script, phone_vs_computer.py, that reads the JSON files of the extended listening history. The video files were left out (431 events, mostly podcasts), and so were podcast episodes and rows without a track name in the audio files. Rows that appeared in two files where the exports overlapped were counted once. Each event was sorted by its "platform" field: Huawei, iPhone, "ios" and Android count as phone, and everything else (Windows, OS X, "osx" and the web player) counts as computer. Hours were added up for each year from the "ms_played" field, and the chart was drawn with the Matplotlib library. It starts in 2017 because 2016 has only about 6 hours. The yearly hours are in phone-computer-hours.csv.
 
-**Choices and their implications**
+**Limitations**
 
 Counting hours rather than plays gives long pieces more weight than skipped songs. Since my move to classical music brought longer tracks, this choice strengthens the shift to the computer in later years.
 
