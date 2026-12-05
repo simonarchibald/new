@@ -15,8 +15,6 @@ I originally wanted to look at how my music taste has changed since 2018, from p
 - Spotify Technical Log: app events from April 2026, most of the useful ones from August.
 - YouTube watch history from Google Takeout: May 31 to November 20, 2026.
 
-The raw files contain personal information, so they aren't in this repository. Only counts taken from them are.
-
 ## From phone to computer
 
 ![Share of music listening hours on phone and computer, 2017 to 2026](PDAP/phone-vs-computer.png)
