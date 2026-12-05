@@ -1,8 +1,9 @@
 # An Archaeology of Listening, 2018–2026
 
-Simon Archibald\
 Personal Digital Archaeology Project\
-HIST3000a, Dr. Shawn Graham\
+Simon Archibald\
+HIST3000a\
+Dr. Shawn Graham\
 December 7, 2026
 
 ## Question
