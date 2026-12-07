@@ -88,3 +88,7 @@ Only counts are in this public repository, because the raw files contain persona
 **Website**
 
 The one-page website is the README.md at the front of this repository.
+
+December 7
+
+I changed the start of the study from 2018 to 2017. I had chosen 2018 before I downloaded the export, believing that was when my listening history began. The export actually begins in October 2016, but 2016 has only about 6 hours of listening, so 2017 is the first full year. The chart already started in 2017, and the 2017 figures for phone share, offline listening and completed plays had already been calculated. No 2017 figure was calculated for shuffle, so that comparison still starts in 2018.
