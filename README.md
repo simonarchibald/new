@@ -57,7 +57,7 @@ In these months I listened mostly through wired earbuds. For 2018 to 2025 I have
 
 ## What Was Not Recorded
 
-Since late October I have rarely used the Spotify app on my MacBook and have listened mostly through Spotify's web player or on YouTube. The MacBook disappears from the Technical Log after October 24, although I did not stop listening on it. The web player does not record the device model or the headphones, and the YouTube history has no device and no length of viewing ([monthly counts](PDAP/youtube-spotify-monthly.csv)). Safari also reports my M1 MacBook as an "Intel Mac OS X 10_15_7", so the browser records are less reliable about the device than the app records. In November 2026 I had more music entries on YouTube (252, to the 20th) than plays on Spotify (144, to the 18th), although the two are not counted in the same way.
+Since late October I have rarely used the Spotify app on my MacBook and have listened mostly through Spotify's web player or on YouTube. The web player does not record the device model or the headphones, so the MacBook disappears from the Technical Log after October 24, although I did not stop listening on it. Safari even reports my M1 MacBook as an "Intel Mac OS X 10_15_7". The YouTube history records even less, with no device and no length of viewing. In November 2026 I had more music entries on YouTube (252, to the 20th) than plays on Spotify (144, to the 18th) (monthly counts), although the two are not counted in the same way: Spotify records a play even if I skipped the track after a few seconds, while YouTube records a video once, however long I watched it.
 
 ## Conclusion
 
