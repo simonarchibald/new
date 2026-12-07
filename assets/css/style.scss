@@ -8,9 +8,13 @@ body, .markdown-body {
   font-family: "EB Garamond", Garamond, serif;
 }
 
+.markdown-body h1,
+.markdown-body h2 {
+  border-bottom: none;
+}
+
 .markdown-body h1 {
   text-align: center;
-  border-bottom: none;
 }
 
 .markdown-body h1 + p {
