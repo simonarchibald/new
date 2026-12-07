@@ -2,7 +2,7 @@
 
 Personal Digital Archaeology Project\
 Simon Archibald\
-HIST3000a\
+HIST 3000a\
 Dr. Shawn Graham\
 December 7, 2026
 
