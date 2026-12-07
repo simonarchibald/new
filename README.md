@@ -19,13 +19,13 @@ I originally wanted to look at how my music taste has changed since 2018, from p
 - Spotify Technical Log: app events from April 2026, most of the useful ones from August.
 - YouTube watch history from Google Takeout: May 31 to November 20, 2026.
 
-## From phone to computer
+## Listening Data
 
 ![Share of music listening hours on phone and computer, 2017 to 2026](PDAP/phone-vs-computer.png)
 
 In 2018 and 2019 about 90% of my music listening was on my phone. It stayed around 70% until 2023. In 2024 this reversed, and in 2025 72% of my music listening was on my Mac. In 2026, up to November 11, the figure was 91%.
 
-## The devices
+## Devices
 
 - iPhone 4S: 2016 to September 2017
 - Windows PC: 2016 to 2018
@@ -37,13 +37,13 @@ In 2018 and 2019 about 90% of my music listening was on my phone. It stayed arou
 
 These are the dates on which each device appears in Spotify's records, not necessarily the dates on which I bought it or stopped using it. After October 14, 2022, the listening history only records "ios" or "osx", so the later models come from the Technical Log.
 
-## How I listened
+## How My Listening Changed
 
 In 2018, 93% of plays were on shuffle and 62% were offline downloads. By 2025 shuffle was down to about 40% and offline listening was at 0%. The share of plays that ran to the end of the track went from 14% in 2018 to 54% in 2025.
 
 This suggests I went from skipping through downloaded songs on my phone to playing whole pieces on my computer. The move to the computer came in the same years as my move to classical music, and in 2025 I listened to about 1,190 hours of Bach. The data show these changes happening together, but they don't show that one caused the other.
 
-## Headphones and speakers
+## Headphones and Speakers
 
 The listening history says nothing about headphones or speakers. The Technical Log does, but only for a few months. From August 20 to November 16, 2026, it records these outputs ([counts](PDAP/data/audio-outputs-2026.csv)):
 
@@ -55,13 +55,14 @@ The listening history says nothing about headphones or speakers. The Technical L
 
 In these months I listened mostly through wired earbuds. For 2018 to 2025 I have no record of this kind.
 
-## What Spotify does not see
+## What Was Not Recorded
 
 I now rarely use the Spotify app, and have begun mostly using the web player or YouTube instead. The web player doesn't record the device model or the headphones, and the YouTube history has no device and no length of viewing ([monthly counts](PDAP/data/youtube-spotify-monthly.csv)). In November 2026 I had more music entries on YouTube (252, to the 20th) than plays on Spotify (144, to the 18th), although the two aren't counted in the same way.
 
-## What this shows
+## Conclusion
 
 The data record the phones and computers I used much better than the headphones, earbuds and speakers, because what can be known about my listening depends on what each company chose to record. In the Week 8 lecture Dr. Graham suggested that generative AI could be studied archaeologically, as "layers of dead data, pattern detection throughout." My export has the same structure. Underneath are ten years of my plays, and running over them are Spotify's own models, which generate daylists, predict playback and infer advertising categories. The records I am studying were therefore made partly for those systems, and they keep what an app can observe: which device played a track, for how long, and whether it was skipped. More than 350,000 rows showed me the devices I used and how many times I played each song, but very little about my experience. Archaeology has always known people through the objects that happened to survive them, however partial or false, and often without knowing the reason they were made.
+
 ## More
 
 - [paradata.md](PDAP/paradata.md): how the data were collected and processed, with choices and problems
