@@ -19,9 +19,12 @@ I originally wanted to look at how my taste in music has changed since 2018, fro
 - Spotify Technical Log: app events from April 2026, most of the useful ones from August.
 - YouTube watch history from Google Takeout: May 31 to November 20, 2026.
 
+The export begins in October 2016, but I take 2018 as my starting point; the earlier records appear only in the chart and the list of devices, as background.
+
 ## Listening Data
 
 ![Share of music listening hours on phone and computer, 2017 to 2026](PDAP/phone-vs-computer.png)
+*The chart begins in 2017, because 2016 has only about 6 hours of listening.*
 
 In 2018 and 2019 about 90% of my music listening was on my phone. It stayed around 70% until 2023. In 2024 this reversed, and in 2025 72% of my music listening was on my Mac. In 2026, up to November 11, the figure was 91%.
 
