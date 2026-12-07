@@ -10,7 +10,7 @@ December 7, 2026
 
 How has the material infrastructure through which I listen to music changed since 2018, and how has that shaped my listening?
 
-I originally wanted to look at how my music taste has changed since 2018, from predominantly EDM, rap, and pop to almost entirely classical music. After feedback from Dr. Graham, I decided to focus more on the physical side of listening.
+I originally wanted to look at how my taste in music has changed since 2018, from predominantly EDM, rap, and pop to almost entirely classical music. After feedback from Dr. Graham, I decided to focus more on the physical side of listening.
 
 ## Sources
 
@@ -41,7 +41,7 @@ These are the dates on which each device appears in Spotify's records, not neces
 
 In 2018, 93% of plays were on shuffle and 62% were offline downloads. By 2025 shuffle was down to about 40% and offline listening was at 0%. The share of plays that ran to the end of the track went from 14% in 2018 to 54% in 2025.
 
-This suggests I went from skipping through downloaded songs on my phone to playing whole pieces on my computer. The move to the computer came in the same years as my move to classical music, and in 2025 I listened to about 1,190 hours of Bach. The data show these changes happening together, but they don't show that one caused the other.
+This suggests I went from skipping through downloaded songs on my phone to playing whole pieces on my computer. The move to the computer came in the same years as my move to classical music, and in 2025 I listened to about 1,190 hours of Bach. The data show these changes happening together, but they do not show that one caused the other.
 
 ## Headphones and Speakers
 
@@ -57,11 +57,11 @@ In these months I listened mostly through wired earbuds. For 2018 to 2025 I have
 
 ## What Was Not Recorded
 
-I now rarely use the Spotify app, and have begun mostly using the web player or YouTube instead. The web player doesn't record the device model or the headphones, and the YouTube history has no device and no length of viewing ([monthly counts](PDAP/data/youtube-spotify-monthly.csv)). In November 2026 I had more music entries on YouTube (252, to the 20th) than plays on Spotify (144, to the 18th), although the two aren't counted in the same way.
+Since late October I have rarely used the Spotify app on my MacBook and have listened mostly through Spotify's web player or on YouTube. The MacBook disappears from the Technical Log after October 24, although I did not stop listening on it. The web player does not record the device model or the headphones, and the YouTube history has no device and no length of viewing ([monthly counts](PDAP/data/youtube-spotify-monthly.csv)). Safari also reports my M1 MacBook as an "Intel Mac OS X 10_15_7", so the browser records are less reliable about the device than the app records. In November 2026 I had more music entries on YouTube (252, to the 20th) than plays on Spotify (144, to the 18th), although the two are not counted in the same way.
 
 ## Conclusion
 
-The data record the phones and computers I used much better than the headphones, earbuds and speakers, because what can be known about my listening depends on what each company chose to record. In the Week 8 lecture Dr. Graham suggested that generative AI could be studied archaeologically, as "layers of dead data, pattern detection throughout." My export has the same structure. Underneath are ten years of my plays, and running over them are Spotify's own models, which generate daylists, predict playback and infer advertising categories. The records I am studying were therefore made partly for those systems, and they keep what an app can observe: which device played a track, for how long, and whether it was skipped. More than 350,000 rows showed me the devices I used and how many times I played each song, but very little about my experience. Archaeology has always known people through the objects that happened to survive them, however partial or false, and often without knowing the reason they were made.
+The data record the phones and computers I used much better than the headphones, earbuds and speakers, because what can be known about my listening depends on what each company chose to record. In the Week 8 lecture Dr. Graham suggested that generative AI could be studied archaeologically, as "layers of dead data, pattern detection throughout." My export has the same structure. Underneath are ten years of my plays, and running over them are Spotify's own models, which generate daylists, predict playback and infer advertising categories. The records I am studying were therefore made partly for those systems, and they keep what an app can observe: which device played a track, for how long, and whether it was skipped. More than 350,000 rows showed me the devices I used and how many times I played each song, but very little about my experience. Archaeology has always known people through the objects that happened to survive them, however partial or misleading, and often without knowing why they were made.
 
 ## More
 
