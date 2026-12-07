@@ -24,6 +24,7 @@ The export begins in October 2016, but 2016 has only about 6 hours of listening,
 ## Listening Data
 
 ![Share of music listening hours on phone and computer, 2017 to 2026](PDAP/phone-vs-computer.png)
+*Share of my music listening hours on phone and on computer, by year, excluding podcasts.*
 
 In 2017 about 85% of my music listening was on my phone, and in 2018 and 2019 about 90%. It stayed around 70% until 2023. In 2024 this reversed, and in 2025 72% of my music listening was on my Mac. In 2026, up to November 11, the figure was 91%.
 
