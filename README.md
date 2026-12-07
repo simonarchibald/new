@@ -61,7 +61,7 @@ Since late October I have rarely used the Spotify app on my MacBook and have lis
 
 ## Conclusion
 
-Archaeology has always known people through the objects that happened to survive them, however fragmented, and often without knowing why they were made. In the Week 8 lecture Dr. Graham suggested that generative AI could be studied archaeologically, as "layers of dead data, pattern detection throughout." My export has the same structure. Underlying it are ten years of my plays, and over them are Spotify's own systems, which recommend music to me and organize my activity into categories useful to its business. The records I am studying are therefore less a representation of how I engaged with the music than of the inputs I made in the software. More than 350,000 rows showed me the devices I used and how many times I played each song, but very little about my experience.
+Archaeologists have always known people through the objects that happened to survive them, however fragmented, and sometimes without knowing the reason they were made. In the Week 8 lecture Dr. Graham suggested that generative AI could be studied archaeologically, as "layers of dead data, pattern detection throughout." My export has the same structure. Underlying it are ten years of my listening history, and over them are Spotify's own systems, which organize my activity into categories useful to its business. What the records showed me was therefore less a history of how I engaged with the music than a history of the inputs I made in the software. Like shards of pottery from successive strata in Crete or Mycenae, which can show when a style changed without explaining it, my data told me when my listening changed, but not why.
 
 ## More
 
