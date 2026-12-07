@@ -1,4 +1,4 @@
-# An Archaeology of Listening, 2018–2026
+# An Archaeology of My Listening, 2018–2026
 
 Personal Digital Archaeology Project\
 Simon Archibald\
