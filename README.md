@@ -45,7 +45,7 @@ This suggests I went from skipping through downloaded songs on my phone to playi
 
 ## Headphones and Speakers
 
-The listening history says nothing about headphones or speakers. The Technical Log does, but only for a few months. From August 20 to November 16, 2026, it records these outputs ([counts](PDAP/data/audio-outputs-2026.csv)):
+The listening history says nothing about headphones or speakers. The Technical Log does, but only for a few months. From August 20 to November 16, 2026, it records these outputs ([counts](PDAP/audio-outputs-2026.csv)):
 
 - MacBook Air, "External Headphones" (Apple wired earbuds in the headphone jack): 1,703
 - iPhone, EarPods: 496
@@ -57,7 +57,7 @@ In these months I listened mostly through wired earbuds. For 2018 to 2025 I have
 
 ## What Was Not Recorded
 
-Since late October I have rarely used the Spotify app on my MacBook and have listened mostly through Spotify's web player or on YouTube. The MacBook disappears from the Technical Log after October 24, although I did not stop listening on it. The web player does not record the device model or the headphones, and the YouTube history has no device and no length of viewing ([monthly counts](PDAP/data/youtube-spotify-monthly.csv)). Safari also reports my M1 MacBook as an "Intel Mac OS X 10_15_7", so the browser records are less reliable about the device than the app records. In November 2026 I had more music entries on YouTube (252, to the 20th) than plays on Spotify (144, to the 18th), although the two are not counted in the same way.
+Since late October I have rarely used the Spotify app on my MacBook and have listened mostly through Spotify's web player or on YouTube. The MacBook disappears from the Technical Log after October 24, although I did not stop listening on it. The web player does not record the device model or the headphones, and the YouTube history has no device and no length of viewing ([monthly counts](PDAP/youtube-spotify-monthly.csv)). Safari also reports my M1 MacBook as an "Intel Mac OS X 10_15_7", so the browser records are less reliable about the device than the app records. In November 2026 I had more music entries on YouTube (252, to the 20th) than plays on Spotify (144, to the 18th), although the two are not counted in the same way.
 
 ## Conclusion
 
