@@ -41,7 +41,7 @@ These are the dates on which each device appears in Spotify's records, not neces
 
 ## How My Listening Changed
 
-In 2017, 35% of plays were offline downloads; the share rose to 62% in 2018 and fell to 0% by 2025. Shuffle, on for 93% of plays in 2018, was down to about 40% by 2025. The share of plays that ran to the end of the track went from 7% in 2017 to 54% in 2025.
+In 2017, 35% of plays were offline downloads; the share rose to 62% in 2018 and fell to 0% by 2025. Shuffle was active for 93% of plays in 2018 and fell to about 40% by 2025. The share of plays that ran to the end of the track went from 7% in 2017 to 54% in 2025.
 
 This suggests I went from skipping through downloaded songs on my phone to playing whole pieces on my computer. The move to the computer came in the same years as my move to classical music, and in 2025 I listened to about 1,190 hours of Bach. The data show these changes happening together, but they do not show that one caused the other.
 
